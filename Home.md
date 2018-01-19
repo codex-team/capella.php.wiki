@@ -1,1 +1,17 @@
-Welcome to the capella.php wiki!
+Welcome to the PHP SDK for CodeX [Capella](https://github.com/codex-team/capella#readme) wiki!
+1. [PHP SDK for the Capella](PHP-SDK-for-CodeX-Capella)
+2. [\Capella\Capella](\Capella\Capella)
+    1. [static upload](\Capella\Capella#static-uploadpath)
+    2. [static image](\Capella\Capella#static-imageid)
+3. [\Capella\Uploader](\Capella\Uploader)
+    1. [upload](\Capella\Uploader#uploadpath)
+4. [\Capella\CapellaImage](\Capella\CapellaImage)
+    1. [__constructor](\Capella\CapellaImage#__constructorid)
+    2. [resize](\Capella\CapellaImage#resizewidth-height--null)
+    3. [crop](\Capella\CapellaImage#cropwidth-height--null-left--null-top--null)
+    4. [pixelize](\Capella\CapellaImage#pixelizesize)
+    5. [clear](\Capella\CapellaImage#clear)
+    6. [url](\Capella\CapellaImage#url)
+5. [\Capella\CapellaException](\Capella\CapellaException)
+6. [LICENSE](LICENSE)
+
