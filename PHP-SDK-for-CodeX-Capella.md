@@ -14,28 +14,28 @@ First, read CodeX Capella [documentation](https://github.com/codex-team/capella#
 
 #### Uploading
 ```php
-use \Capella\Capella;
+use \CodeX\Capella\Capella;
 
 $image = Capella::upload('path-or-url-to-your-picture');
 
 $url = $image->url();
 ```
 
-[More](%5CCapella%5CCapella#static-uploadpath)
+[More](\Capella\Capella#static-uploadpath)
 
 #### Get image by known id
 ```php
-use \Capella\Capella;
+use \CodeX\Capella\Capella;
 
 $image = Capella::image('abcdef-1234-abcd-1234');
 ```
 
-[More](%5CCapella%5CCapella#static-imageid)
+[More](\Capella\Capella#static-imageid)
 
 #### Working with filters
 
 ```php
-use \Capella\Capella;
+use \CodeX\Capella\Capella;
 
 $image = Capella::upload('picture.jpg');
 
@@ -46,7 +46,7 @@ $url = $image->crop(100, 200);
 echo $url; // https://capella.pics/<id>/crop/100x200
 ```
 
-[More](CapellaImage)
+[More](\Capella\CapellaImage)
 
 ## Requirements
 ```
