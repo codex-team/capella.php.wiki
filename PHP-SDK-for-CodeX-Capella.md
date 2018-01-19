@@ -3,7 +3,7 @@ This wiki provides documentation for PHP SDK for the CodeX Capella.
 ## Installation
 
 ```bash
-$ composer require capella
+$ composer require codex-team/capella
 ```
 
 Or just clone this repository and include `src/Capella.php` to your bootstrap file.
