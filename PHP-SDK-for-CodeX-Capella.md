@@ -52,7 +52,7 @@ echo $url; // https://capella.pics/<id>/crop/100x200
 
 CodeX Capella [documentation](https://github.com/codex-team/capella#readme)
 
-Full PHP SDK [documentation](https://github.com/codex-team/capella.php/docs/sdk.md)
+Full PHP SDK [documentation](docs/sdk.md)
 
 ## Requirements
 ```
@@ -68,7 +68,7 @@ Know how to improve PHP SDK for Capella? Fork it and send pull request.
 You can also write questions and suggestions to the [CodeX Team’s email](mailto:team@ifmo.su).
 
 ## License
-[MIT](https://github.com/codex-team/capella.php/LICENSE)
+[MIT](LICENSE)
 
 ## Contacs
 CodeX Team – [ifmo.su](https://ifmo.su)
