@@ -1,5 +1,3 @@
-## `\Capella\Capella`
-
 This class provides two basic methods for working with [Capella API](https://github.com/codex-team/capella#readme).
  
  #### `static upload($path)`
