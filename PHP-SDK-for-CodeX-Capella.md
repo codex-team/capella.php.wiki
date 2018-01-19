@@ -21,7 +21,7 @@ $image = Capella::upload('path-or-url-to-your-picture');
 $url = $image->url();
 ```
 
-[More](https://github.com/codex-team/capella.php/docs/sdk.md#static-uploadpath)
+[More](%5CCapella%5CCapella#static-uploadpath)
 
 #### Get image by known id
 ```php
@@ -30,7 +30,7 @@ use \Capella\Capella;
 $image = Capella::image('abcdef-1234-abcd-1234');
 ```
 
-[More](https://github.com/codex-team/capella.php/docs/sdk.md#static-imageid)
+[More](%5CCapella%5CCapella#static-imageid)
 
 #### Working with filters
 
