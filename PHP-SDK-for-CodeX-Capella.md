@@ -1,6 +1,4 @@
-# PHP SDK for CodeX Capella
-
-This repository provides PHP SDK for working with the Capella API
+This wiki provides documentation for PHP SDK for the CodeX Capella.
 
 ## Installation
 
