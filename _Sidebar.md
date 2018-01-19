@@ -1,4 +1,4 @@
-1. PHP SDK for CodeX Capella
+1. PHP SDK for the Capella
 2. \Capella\Capella
     1. static upload($path)
     2. static image($id)
