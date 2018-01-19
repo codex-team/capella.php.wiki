@@ -46,13 +46,7 @@ $url = $image->crop(100, 200);
 echo $url; // https://capella.pics/<id>/crop/100x200
 ```
 
-[More](https://github.com/codex-team/capella.php/docs/sdk.md#capellacapellaimage)
-
-## Docs
-
-CodeX Capella [documentation](https://github.com/codex-team/capella#readme)
-
-Full PHP SDK [documentation](docs/sdk.md)
+[More](CapellaImage)
 
 ## Requirements
 ```
